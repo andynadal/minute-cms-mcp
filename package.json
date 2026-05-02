@@ -1,0 +1,51 @@
+{
+  "name": "@andynadal/minute-cms-server",
+  "version": "1.0.0",
+  "description": "MCP server for MinuteCMS – connect your CMS content (PRDs, blogs, definitions, etc.) to your AI models",
+  "keywords": [
+    "mcp",
+    "minutecms",
+    "cms",
+    "ai",
+    "llm",
+    "claude",
+    "copilot",
+    "model-context-protocol"
+  ],
+  "author": "Andy Nadal",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "minute-cms-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andynadal/minute-cms-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/andynadal/minute-cms-mcp/issues"
+  },
+  "homepage": "https://github.com/andynadal/minute-cms-mcp#readme"
+}
